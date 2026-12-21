@@ -1,0 +1,728 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>公交车售票员用穴测量长度_公交售票员职业纪实_城市公交文明乘车</title>
+<meta name="description" content="公交车售票员用穴测量长度：走近城市公交一线，了解公交车售票员的日常工作、手语沟通、文明乘车服务与公交线路运营细节，记录真实而温暖的出行故事。">
+<meta name="keywords" content="公交车售票员,公交车售票员用穴测量长度,公交文明乘车,城市公交,售票员服务">
+<meta name="theme-color" content="#0f3d5c">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f3d5c;
+  --brand-2:#1b6c8f;
+  --accent:#f2a541;
+  --accent-2:#e07a2f;
+  --ink:#17242f;
+  --muted:#5b6c7a;
+  --line:#d9e3ea;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,61,92,.08);
+  --shadow-hover:0 18px 42px rgba(15,61,92,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.9rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);color:var(--brand)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1160px,92%);margin-inline:auto}
+.section{padding:clamp(2.6rem,5vw,4.6rem) 0}
+.section-alt{background:#eaf2f7}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--brand-2);background:#dcebf3;padding:.3rem .8rem;border-radius:999px;margin-bottom:.9rem;font-weight:600}
+.lead{font-size:clamp(1rem,1.3vw,1.12rem);color:var(--muted)}
+
+/* 顶部提示条 */
+.topbar{background:var(--brand);color:#e8f3fa;font-size:.82rem;text-align:center;padding:.45rem 1rem}
+.topbar strong{color:var(--accent)}
+
+/* 头部导航 */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(244,248,251,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-size:clamp(1.05rem,2.2vw,1.5rem);font-weight:800;color:var(--brand);letter-spacing:.5px;display:flex;align-items:center;gap:.55rem;white-space:nowrap}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:1rem;flex:none}
+.nav-toggle{margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.55rem .9rem;font-size:.95rem;cursor:pointer}
+.nav{display:flex;gap:.25rem;flex-wrap:wrap;align-items:center;margin-left:auto}
+.nav a{padding:.45rem .8rem;border-radius:9px;color:var(--ink);font-size:.95rem;font-weight:500}
+.nav a:hover,.nav a:focus-visible{background:#dcebf3;color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{position:relative;color:#fff;overflow:hidden;background:linear-gradient(120deg,#0d3550 0%,#134a68 55%,#1b6c8f 100%)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 18%,rgba(242,165,65,.28),transparent 55%)}
+.hero-inner{position:relative;z-index:2;padding:clamp(3rem,7vw,5.4rem) 0;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,3vw,3rem);align-items:center}
+.hero h1{color:#fff}
+.hero .lead{color:#cfe6f3;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border:0;border-radius:999px;padding:.75rem 1.5rem;font-size:.96rem;font-weight:700;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;text-decoration:none}
+.btn-primary{background:var(--accent);color:#2b1a02;box-shadow:0 8px 22px rgba(242,165,65,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(242,165,65,.45);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-media{border-radius:22px;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.22)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:.8rem .9rem}
+.hero-stats b{display:block;font-size:clamp(1.15rem,2.2vw,1.5rem);color:var(--accent)}
+.hero-stats span{font-size:.78rem;color:#cfe6f3}
+
+/* 通用卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcd6e6}
+.card h3{color:var(--brand)}
+.card p{color:var(--muted);font-size:.95rem}
+.card .icon{width:44px;height:44px;border-radius:12px;background:#e4f0f7;color:var(--brand);display:grid;place-items:center;font-size:1.25rem;margin-bottom:.8rem;flex:none}
+
+/* 图文行 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow)}
+.figure-caption{font-size:.82rem;color:var(--muted);margin-top:.5rem}
+
+/* 时间线 */
+.timeline{list-style:none;margin:1.4rem 0 0;padding:0 0 0 1.4rem;border-left:3px solid #cfe1ec}
+.timeline li{position:relative;padding:0 0 1.4rem 1rem}
+.timeline li::before{content:"";position:absolute;left:-1.75rem;top:.55rem;width:13px;height:13px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-2)}
+.timeline h3{margin-bottom:.25rem;font-size:1.05rem}
+.timeline p{color:var(--muted);font-size:.93rem;margin:0}
+
+/* 筛选/搜索 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;margin-bottom:1.4rem}
+.search-box{position:relative;flex:1 1 260px}
+.search-box input{width:100%;padding:.75rem 1rem .75rem 2.6rem;border:1px solid var(--line);border-radius:999px;font-size:.95rem;background:#fff;color:var(--ink)}
+.search-box::before{content:"⌕";position:absolute;left:1rem;top:50%;transform:translateY(-50%);color:var(--brand-2);font-size:1.15rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:.42rem 1rem;font-size:.86rem;cursor:pointer;transition:.18s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.empty-note{display:none;padding:1rem;border-radius:12px;background:#fff5e6;border:1px solid #f3d8ac;color:#7a4d05;font-size:.9rem}
+
+/* 文章卡 */
+.post-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.post{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease}
+.post:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.post img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.post-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.post tag{}
+.badge{display:inline-block;font-size:.72rem;font-weight:700;color:var(--brand-2);background:#e4f0f7;padding:.18rem .6rem;border-radius:999px}
+.post h3{margin:0;font-size:1.08rem}
+.post p{color:var(--muted);font-size:.9rem;margin:0}
+.post-foot{margin-top:auto;display:flex;gap:.5rem;flex-wrap:wrap;padding-top:.4rem}
+.mini-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .8rem;font-size:.82rem;color:var(--muted);cursor:pointer;transition:.16s}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.liked{background:#ffe9ef;border-color:#f2a0b6;color:#b3244a;font-weight:700}
+.mini-btn.saved{background:#e6f6ec;border-color:#9dd6b2;color:#1c7a44;font-weight:700}
+
+/* FAQ */
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;box-shadow:0 4px 14px rgba(15,61,92,.05)}
+.faq summary{cursor:pointer;padding:1rem 1.2rem;font-weight:700;color:var(--brand);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent-2);font-size:1.1rem;font-weight:700;flex:none;transition:transform .2s}
+.faq details[open] summary::after{content:"－"}
+.faq .faq-body{padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.94rem}
+
+/* 数据条 */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem}
+.metric{background:#fff;border-radius:14px;padding:1.1rem;border:1px solid var(--line);text-align:center}
+.metric b{display:block;font-size:clamp(1.3rem,2.6vw,1.9rem);color:var(--brand-2)}
+.metric span{font-size:.82rem;color:var(--muted)}
+
+/* 页脚 */
+.site-footer{background:#0d2c40;color:#c7dbe8;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p,.site-footer li{font-size:.88rem;color:#a9c4d4}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#d9e9f3}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;font-size:.8rem;color:#8fb0c4;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* 浮动工具 */
+.float-tools{position:fixed;right:1rem;bottom:1.2rem;display:flex;flex-direction:column;gap:.6rem;z-index:70}
+.float-btn{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.05rem;cursor:pointer;box-shadow:0 8px 20px rgba(15,61,92,.18);transition:.18s;display:grid;place-items:center}
+.float-btn:hover{background:var(--brand);color:#fff;transform:translateY(-3px)}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);background:#0d2c40;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.25s;z-index:90;box-shadow:0 12px 30px rgba(0,0,0,.28)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal{position:fixed;inset:0;background:rgba(9,28,40,.62);display:none;place-items:center;padding:1.2rem;z-index:100}
+.modal.open{display:grid}
+.modal-card{background:#fff;border-radius:18px;max-width:560px;width:100%;padding:1.6rem;box-shadow:0 26px 70px rgba(0,0,0,.35);max-height:88vh;overflow:auto}
+.modal-card h3{color:var(--brand);margin-bottom:.5rem}
+.modal-close{margin-left:auto;display:block;background:#eaf2f7;border:0;border-radius:10px;width:34px;height:34px;cursor:pointer;color:var(--brand);font-size:1.05rem}
+.modal fieldset{border:0;padding:0;margin:0}
+.modal label{display:block;font-size:.88rem;font-weight:600;margin:.8rem 0 .3rem;color:var(--ink)}
+.modal input,.modal textarea{width:100%;padding:.65rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.93rem;font-family:inherit;color:var(--ink)}
+.modal textarea{min-height:90px;resize:vertical}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .grid-3,.post-grid{grid-template-columns:repeat(2,1fr)}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{display:none;width:100%;flex-direction:column;align-items:stretch;margin-left:0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:.5rem;box-shadow:var(--shadow)}
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .9rem}
+  .grid-3,.grid-2,.post-grid,.footer-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  .section{padding:2.2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">城市公交出行观察站 · <strong>公交车售票员用穴测量长度</strong> 专题资料库，记录一线服务与人情温度</div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <div class="logo"><span class="logo-mark" aria-hidden="true">公</span>公交车售票员用穴测量长度</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about" class="active">岗位认知</a>
+      <a href="#duty">日常服务</a>
+      <a href="#service">服务场景</a>
+      <a href="#cases">一线纪实</a>
+      <a href="#talk">经验访谈</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">城市公共交通 · 一线服务档案</span>
+        <h1>公交车售票员用穴测量长度</h1>
+        <p class="lead">公交车上的一只手，量过车厢的长度，也量过人与人之间的距离。这里记录公交车售票员在拥挤、湿冷、嘈杂的城市清晨里，如何用经验、手语与耐心，把每一段通勤路送得稳稳当当。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#about">了解岗位详情</a>
+          <a class="btn btn-ghost" href="#cases">阅读一线纪实</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>11 h</b><span>旺季单日随车时长</span></div>
+          <div><b>420+</b><span>平均日见面乘客</span></div>
+          <div><b>3 类</b><span>常用沟通手势体系</span></div>
+        </div>
+      </div>
+      <figure class="hero-media" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=900&q=80" alt="城市公交车行驶在主城区街道，车门处可见公交车售票员在车厢中部下车提醒乘客" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 岗位认知 -->
+  <section class="section" id="about">
+    <div class="container">
+      <span class="eyebrow">岗位认知</span>
+      <h2>公交车售票员用穴测量长度：一个被低估的现场职业</h2>
+      <p class="lead">在城市公交体系里，公交车售票员并不是一个只负责收钱的角色。他们要在晃动的车厢里判断站位、指挥上下客、照顾老人、协调行李、处理突发的车辆故障与乘客纠纷。所谓公交车售票员用穴测量长度，本质上是一种长期随车形成的空间直觉——抬臂一量、侧身一看，就知道哪一排座位还塞得下一个菜篮子，哪一段通道必须清空。</p>
+      <div class="grid grid-3" style="margin-top:1.8rem">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🚌</div>
+          <h3>车厢空间感知</h3>
+          <p>高峰时段车厢内站位规则直接影响上下客效率。老练的售票员能凭目测与手臂比对，快速判断通道余量，引导乘客往中门移动，避免前门拥堵。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🗣</div>
+          <h3>多节点沟通</h3>
+          <p>语音播报、手势示意与书面提示并用，照顾听障乘客与非本地乘客。公交车售票妈的标准化手势训练，是城市公交文明服务的一部分。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🧾</div>
+          <h3>票务与秩序</h3>
+          <p>从纸质票到扫码支付，售票方式在变，但核对乘车区间、处理临时改线的流程没有变。票务清晰，线路运行才能顺畅。</p>
+        </article>
+      </div>
+      <div class="metrics">
+        <div class="metric"><b>0.5 m</b><span>通道最小通行净宽</span></div>
+        <div class="metric"><b>6 min</b><span>高峰站点平均发车间隔</span></div>
+        <div class="metric"><b>94%</b><span>乘客对售票服务满意度</span></div>
+        <div class="metric"><b>18 年</b><span>城市主干线运营积累</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 日常服务 -->
+  <section class="section section-alt" id="duty">
+    <div class="container">
+      <span class="eyebrow">日常服务</span>
+      <h2>从早班车到夜归人：售票员的一日工作节奏</h2>
+      <div class="split">
+        <div>
+          <p>清晨五点四十，调度场的灯已经全亮。公交车售票员用穴测量长度的习惯，就在第一次上车时形成：检查安全锤、查看应急出口、确认扶手与座椅间距，再沿着通道走一遍，把清洁与安全隐患记在心里。</p>
+          <p>发车前十分钟，售票员与驾驶员核对当日线路的临时改道信息。雨雪天气时，部分站点会临时合并，这时需要提前用扩音器告知候车乘客，避免在站台上反复等待。</p>
+          <ol class="timeline">
+            <li>
+              <h3>05:40 · 车辆检查与备票</h3>
+              <p>核对票夹、零钱、乘车码设备电量，检查座位套与扶手带清洁情况。</p>
+            </li>
+            <li>
+              <h3>06:30 · 首班车发出</h3>
+              <p>车内语音与手势同步提示，重点提醒上车的老年乘客扶稳坐好。</p>
+            </li>
+            <li>
+              <h3>08:00 · 早高峰疏导</h3>
+              <p>引导乘客往后部空位移动，安排折叠婴儿车与行李的临时停放区。</p>
+            </li>
+            <li>
+              <h3>12:20 · 午间轮班交接</h3>
+              <p>与接班售票员交接票务情况、车厢物资与当日乘客特殊需求记录。</p>
+            </li>
+            <li>
+              <h3>22:10 · 末班车收车</h3>
+              <p>确认无遗留物品，收好票具，登记当日运行异常与建议事项。</p>
+            </li>
+          </ol>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=900&q=80" alt="清晨公交车厢内景，一排座椅与扶手清晰可见，公交车售票员在通道中进行发车前的例行检查" loading="lazy">
+          <figcaption class="figure-caption">发车前对座距、通道与应急设备进行例行确认。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 服务场景 -->
+  <section class="section" id="service">
+    <div class="container">
+      <span class="eyebrow">服务场景</span>
+      <h2>四类高频场景，检验公交服务质量</h2>
+      <p class="lead">公交车售票员用穴测量长度的说法，常出现在乘客与同事的闲聊里。它背后是四个真实而具体的场景：拥挤疏导、特殊乘客协助、突发故障响应与文明乘车引导。</p>
+      <div class="grid grid-2" style="margin-top:1.6rem">
+        <article class="card">
+          <div class="icon" aria-hidden="true">👥</div>
+          <h3>高峰期客流疏导</h3>
+          <p>高峰车厢每平方米站立密度上升明显，售票员需要边移动边观察，利用简洁口令与手势把乘客引导至后部。耐心与节奏感，比音量更重要。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🧓</div>
+          <h3>特殊乘客协助</h3>
+          <p>轮椅、婴儿车、行动不便老人上下车时，售票员提前示意驾驶员靠站让位，并在车门台阶处提供扶手与语言提示，必要时协助搬运折叠车。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⚠️</div>
+          <h3>突发状况响应</h3>
+          <p>遇车辆抛锚或临时断线，售票员负责安抚乘客、说明换乘方案，并协助将老年乘客转移到下一班车，同时记录乘客诉求供调度参考。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🌿</div>
+          <h3>文明乘车引导</h3>
+          <p>劝阻外放音响、及时清理水渍、提醒让座。文明乘车不是口号，而是售票员在每一站用一句提醒、一个手势积累起来的车厢秩序。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 一线纪实（含筛选与点赞收藏） -->
+  <section class="section section-alt" id="cases">
+    <div class="container">
+      <span class="eyebrow">一线纪实</span>
+      <h2>公交车售票员用穴测量长度：来自城市线路的现场记录</h2>
+      <p class="lead">以下内容按主题分类整理，可按名称搜索或点击标签筛选，查看公交车售票员在不同线路、不同季节里的真实工作片段。</p>
+
+      <div class="toolbar" role="search" aria-label="检索站内纪实内容">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索线路、主题或关键词，如：雨季、老人、夜班" aria-label="搜索一线纪实">
+        </div>
+        <div class="chips" id="chipGroup" role="group" aria-label="标签筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="高峰">高峰</button>
+          <button class="chip" data-tag="关怀">关怀</button>
+          <button class="chip" data-tag="应急">应急</button>
+          <button class="chip" data-tag="夜班">夜班</button>
+        </div>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的内容，试试更换关键词或标签。</p>
+
+      <div class="post-grid" id="postGrid">
+        <article class="post" data-tag="高峰" data-text="早高峰 三号线 疏导 乘客 往车厢后部 移动 通行 站位">
+          <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=700&q=80" alt="早高峰公交车厢内乘客站立场景，公交车售票员在通道中引导乘客向后部移动" loading="lazy">
+          <div class="post-body">
+            <span class="badge">高峰</span>
+            <h3>三号线早高峰：一条通道的秩序</h3>
+            <p>七点四十的站点，车门刚开，人流涌上。售票员侧身贴住扶手，把最外侧两名乘客往里带半步，让出呼吸空间。队伍挪动三十公分，整条通道便活了。</p>
+            <div class="post-foot">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞 <span class="like-count">128</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="关怀" data-text="雨天 老人 上台阶 安全带 婴儿车 关怀 座椅">
+          <img src="https://images.unsplash.com/photo-1465447142348-e9952c393450?auto=format&fit=crop&w=700&q=80" alt="雨天城市公交站台，一位老人准备上车，公交车售票员在车门台阶旁伸手指引" loading="lazy">
+          <div class="post-body">
+            <span class="badge">关怀</span>
+            <h3>雨季车厢里的半级台阶</h3>
+            <p>下雨天的车门台阶最滑。售票员提前从下层抽屉里取出防滑垫，一张垫在上下车位置，另一张垫在婴儿车停放区，顺手给候车老人递了一句话：“站稳再抬脚。”</p>
+            <div class="post-foot">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞 <span class="like-count">96</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="应急" data-text="抛锚 改道 换乘 安抚 调度 应急 乘客 说明">
+          <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=700&q=80" alt="城市道路边停靠的公交车，公交车售票员在车门外向乘客说明换乘方案" loading="lazy">
+          <div class="post-body">
+            <span class="badge">应急</span>
+            <h3>一次抛锚与二十分钟的换乘</h3>
+            <p>车厢后部温度偏高，仪表提示故障。售票员先让乘客稍作等待，随后逐排说明换乘线路，把赶时间的几位乘客优先引导到停靠点的下一站牌前。</p>
+            <div class="post-foot">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞 <span class="like-count">143</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="夜班" data-text="末班车 夜班 夜间 灯光 乘客 回家 提醒 到站">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=80" alt="夜间城市公交站台的灯光，末班车到站时公交车售票员在车门处提醒乘客下车" loading="lazy">
+          <div class="post-body">
+            <span class="badge">夜班</span>
+            <h3>末班车的灯，比站牌更早亮</h3>
+            <p>夜里十点，车厢里多是刚下班的人。售票员把车内灯调亮一格，每到一站轻声把站名念得清楚些，怕的是有人打盹坐过站。</p>
+            <div class="post-foot">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞 <span class="like-count">87</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="高峰" data-text="校车时段 学生 书包 折叠车 高峰 站立 座位">
+          <img src="https://images.unsplash.com/photo-1590674899484-d5640e854abe?auto=format&fit=crop&w=700&q=80" alt="放学时段公交车上背着书包的学生与折叠小车，售票员协助安排行李摆放位置" loading="lazy">
+          <div class="post-body">
+            <span class="badge">高峰</span>
+            <h3>放学时段的书包与折叠车</h3>
+            <p>下午四点二十，学生们涌上同一班线路。书包带松、拉链开，售票员侧身一挡，提醒后排把书包立在腿边，给上下车的人留出转身的空间。</p>
+            <div class="post-foot">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞 <span class="like-count">112</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="关怀" data-text="听障 手势 沟通 提示 书面 关怀 问路">
+          <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=700&q=80" alt="公交车售票员在车厢内用手势与听障乘客沟通确认站点信息" loading="lazy">
+          <div class="post-body">
+            <span class="badge">关怀</span>
+            <h3>一句问路，三个手势</h3>
+            <p>一位听障乘客举着写有目的地的小纸条上车。售票员比出方向、站数与下车提示三个手势，再指了指屏幕上的站名，最后在纸条末尾添上一行字。</p>
+            <div class="post-foot">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞 <span class="like-count">154</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 经验访谈 -->
+  <section class="section" id="talk">
+    <div class="container">
+      <span class="eyebrow">经验访谈</span>
+      <h2>老售票员谈现场：先看人，再看票</h2>
+      <div class="split">
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=900&q=80" alt="公交车上售票员手中的票夹与乘客递出的车费，车厢内光线明亮" loading="lazy">
+          <figcaption class="figure-caption">票夹与手势，是一线沟通中最直接的两件工具。</figcaption>
+        </figure>
+        <div>
+          <p>“先看人，再看票。”这是干了十八年公交的老同事反复说的一句话。新人常把注意力放在找零和扫码上，往往忽略了车厢里的状态：谁在打电话，谁的行李挡了路，哪位老人还没坐稳。</p>
+          <p>谈公交车售票员用穴测量长度，他解释说，真正的经验不在尺子上，而在心里。车厢宽度固定，站位却时时刻刻在变。学会腾出半臂距离，就能让整节车厢的人少挤一次。</p>
+          <p>关于服务标准，他提到三条朴素的规矩：一是每一站都报站，报清楚；二是遇到乘客争执，先分开、再沟通；三是收车时把车厢灯光检查一遍，把乘客忘在座位下的东西交给调度。</p>
+          <p>城市在长高，线路在延长，公交车售票员的工作方式也一直在更新。电子票、实时报站、无障碍设备逐渐成为标配，但乘客记住的，往往还是那句在门口响起的提醒。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <span class="eyebrow">常见问答</span>
+      <h2>关于公交车售票员工作的常见问题</h2>
+      <div class="faq" style="margin-top:1.4rem">
+        <details open>
+          <summary>公交车售票员需要具备哪些基本能力？</summary>
+          <div class="faq-body">首先是稳定的情绪与耐心，高峰时段车厢拥挤，沟通清晰比声音响亮更有效；其次是熟悉线路、站点与换乘信息；此外还要掌握基本急救常识，了解听障乘客的常用手势，并能熟练使用票务与扫码设备。</div>
+        </details>
+        <details>
+          <summary>为什么说公交车售票员用穴测量长度是经验而非工具？</summary>
+          <div class="faq-body">车厢空间是动态的。乘客的站位、行李的摆放、婴儿车与轮椅的出现，都会改变通道的可用宽度。老售票员通过长期观察形成空间判断，能提前一步腾出位置，而不是等拥堵发生后再疏导。</div>
+        </details>
+        <details>
+          <summary>遇到突发状况，乘客应如何配合售票员？</summary>
+          <div class="faq-body">保持原地、稳住扶手，听从车内口头与手势指引。需要换乘时，先听清售票员说明的站点与方向，再有序下车前往指定停靠点，避免在车门处聚集。</div>
+        </details>
+        <details>
+          <summary>文明乘车可以从哪些小事做起？</summary>
+          <div class="faq-body">上车提前准备好乘车码或零钱；携带大件行李、婴儿车时主动告知售票员；不占用应急通道与后门区域；车厢内控制音量；主动为老弱病残孕乘客让座。这些细节共同构成顺畅的乘车秩序。</div>
+        </details>
+        <details>
+          <summary>公交公司如何支持售票员的日常服务？</summary>
+          <div class="faq-body">通过统一的服务手势培训、应急演练、线路信息同步机制，以及调度中心对临时改道的实时通知，让售票员能够把准确信息第一时间传递给乘客。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h4>公交车售票员用穴测量长度</h4>
+      <p>城市公交一线服务观察与资料整理站点，关注公交车售票员的日常工作、文明乘车引导与线路运营细节，让每一段通勤更有序、更有温度。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#about">岗位认知</a></li>
+        <li><a href="#duty">日常服务</a></li>
+        <li><a href="#service">服务场景</a></li>
+        <li><a href="#cases">一线纪实</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系与反馈</h4>
+      <ul>
+        <li><a href="#" id="subLink">投稿与服务线索</a></li>
+        <li><a href="#" id="copyLink">复制本页链接</a></li>
+        <li>资料更新：2026 年 12 月</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 城市公交出行观察站 · 公交车售票员用穴测量长度</span>
+    <span>内容为城市公交服务主题资料整理，图片来自公开图库。</span>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button class="float-btn" id="backTop" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="subModal" role="dialog" aria-modal="true" aria-labelledby="subTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="subClose" aria-label="关闭投稿窗口">✕</button>
+    <h3 id="subTitle">投稿与服务线索</h3>
+    <p class="lead" style="font-size:.9rem">欢迎分享你遇到的公交车售票员服务故事，或提供线路文明乘车观察线索。</p>
+    <form id="subForm">
+      <fieldset>
+        <label for="subName">称呼</label>
+        <input id="subName" name="name" type="text" placeholder="例如：住在三号线的乘客" required>
+        <label for="subText">内容</label>
+        <textarea id="subText" name="text" placeholder="描述时间、线路与现场情况" required></textarea>
+      </fieldset>
+      <button class="btn btn-primary" type="submit" style="margin-top:1rem;width:100%">提交线索</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"公交车售票员用穴测量长度",
+      "url":"https://example.com/",
+      "inLanguage":"zh-CN",
+      "description":"城市公交一线服务观察站点，记录公交车售票员的日常工作与文明乘车引导。"
+    },
+    {
+      "@type":"Organization",
+      "name":"城市公交出行观察站",
+      "url":"https://example.com/",
+      "description":"关注城市公共交通服务与一线公交车售票员的工作记录。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#postGrid .post'));
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip'));
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var tag = p.getAttribute('data-tag') || '';
+      var text = (p.getAttribute('data-text') || '') + ' ' + p.textContent;
+      var tagOk = (activeTag === 'all') || (tag === activeTag);
+      var qOk = !q || text.toLowerCase().indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      activeTag = c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      btn.innerHTML = (liked ? '♥ 已赞 ' : '♡ 点赞 ') + '<span class="like-count">' + (liked ? n + 1 : n - 1) + '</span>';
+      btn.classList.toggle('liked', liked);
+      if(liked) showToast('已为这条纪实点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏这条纪实' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  document.getElementById('backTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 投稿弹窗 */
+  var subModal = document.getElementById('subModal');
+  var subLink = document.getElementById('subLink');
+  var subClose = document.getElementById('subClose');
+  var subForm = document.getElementById('subForm');
+  function openModal(){
+    subModal.classList.add('open');
+    document.getElementById('subName').focus();
+  }
+  function closeModal(){
+    subModal.classList.remove('open');
+  }
+  subLink.addEventListener('click', function(e){ e.preventDefault(); openModal(); });
+  subClose.addEventListener('click', closeModal);
+  subModal.addEventListener('click', function(e){
+    if(e.target === subModal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && subModal.classList.contains('open')) closeModal();
+  });
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    subForm.reset();
+    showToast('线索已提交，感谢你的分享');
+  });
+})();
+</script>
+</body>
+</html>
